@@ -3,6 +3,8 @@
 Grip controls a browser from the command line, letting an agent and a person share a session. This tap installs the release binary for macOS (Apple silicon or Intel) or Linux x86-64; Homebrew checks the archive's SHA-256 before installing it.
 
 ```sh
+brew tap do-say-go/tap
+brew trust --formula do-say-go/tap/gripui
 brew install do-say-go/tap/gripui
 gripui --version
 ```

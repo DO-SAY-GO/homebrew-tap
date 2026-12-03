@@ -1,7 +1,6 @@
 class Gripui < Formula
   desc "Command-line browser automation for agents and people"
   homepage "https://gripui.com/go/pkg-brew-grip?to=pricing"
-  version "6.5.1"
 
   on_macos do
     on_arm do
@@ -16,8 +15,10 @@ class Gripui < Formula
 
   on_linux do
     depends_on arch: :x86_64
-    url "https://github.com/DO-SAY-GO/gripui/releases/download/v6.5.1/gripui-linux-x64.tar.gz"
-    sha256 "7b2a3bf3195ff18df8c629addb9f08dbcbe052ddfdaf8614b79cc016bc7d9e22"
+    on_intel do
+      url "https://github.com/DO-SAY-GO/gripui/releases/download/v6.5.1/gripui-linux-x64.tar.gz"
+      sha256 "7b2a3bf3195ff18df8c629addb9f08dbcbe052ddfdaf8614b79cc016bc7d9e22"
+    end
   end
 
   def install
