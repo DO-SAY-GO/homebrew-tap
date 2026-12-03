@@ -9,4 +9,4 @@ brew install do-say-go/tap/gripui
 gripui --version
 ```
 
-See [Grip pricing](https://gripui.com/go/pkg-brew-grip?to=pricing) and the [Grip repository](https://github.com/DO-SAY-GO/gripui) for usage.
+See [Grip pricing](https://gripui.com/go/gh-homebrew-tap-readme?to=pricing) and the [Grip repository](https://github.com/DO-SAY-GO/gripui) for usage.
