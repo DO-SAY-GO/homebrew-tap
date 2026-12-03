@@ -1,0 +1,10 @@
+# DOSAYGO Homebrew tap
+
+Grip controls a browser from the command line, letting an agent and a person share a session. This tap installs the release binary for macOS (Apple silicon or Intel) or Linux x86-64; Homebrew checks the archive's SHA-256 before installing it.
+
+```sh
+brew install do-say-go/tap/gripui
+gripui --version
+```
+
+See [Grip pricing](https://gripui.com/go/pkg-brew-grip?to=pricing) and the [Grip repository](https://github.com/DO-SAY-GO/gripui) for usage.
