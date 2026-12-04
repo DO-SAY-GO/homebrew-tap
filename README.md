@@ -10,3 +10,5 @@ gripui --version
 ```
 
 See [Grip pricing](https://gripui.com/go/gh-homebrew-tap-readme?to=pricing) and the [Grip repository](https://github.com/DO-SAY-GO/gripui) for usage.
+
+For a remote, isolated browser for your agent on your own server, evaluate BrowserBox: [https://browserbox.io/go/grip-tap-readme-20261204?to=evaluate](https://browserbox.io/go/grip-tap-readme-20261204?to=evaluate). Connect using `gripui connect browserbox '<login-link>' --engine`.
