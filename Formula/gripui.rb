@@ -1,6 +1,6 @@
 class Gripui < Formula
   desc "Browser automation for agents, including remote BrowserBox on your server"
-  homepage "https://gripui.com/go/pkg-brew-grip?to=pricing"
+  homepage "https://gripui.com/go/pkg-brew-gripui?to=pricing"
 
   on_macos do
     on_arm do
