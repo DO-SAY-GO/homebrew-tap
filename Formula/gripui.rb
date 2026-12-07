@@ -4,20 +4,20 @@ class Gripui < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/DO-SAY-GO/gripui/releases/download/v6.5.1/gripui-macos-arm64.zip"
-      sha256 "410d283b3356738cc4882d8d07a7d527157bf098b52321300e8f287357271fdb"
+      url "https://github.com/DO-SAY-GO/gripui/releases/download/v6.5.2/gripui-macos-arm64.zip"
+      sha256 "2c48b5c02be871c19bd9645ca7a7147d61dbcf0cbd020b4389fae1a4e2d48c0f"
     end
     on_intel do
-      url "https://github.com/DO-SAY-GO/gripui/releases/download/v6.5.1/gripui-macos-x64.zip"
-      sha256 "0d266ecddf23c7bc4d2f46198cec472741d4567dba4085ff97c260925217bd76"
+      url "https://github.com/DO-SAY-GO/gripui/releases/download/v6.5.2/gripui-macos-x64.zip"
+      sha256 "f23fb0faa0777d50e0c346731f5d993147cf3a2b9ea4a5599fdfcb7f7a507431"
     end
   end
 
   on_linux do
     depends_on arch: :x86_64
     on_intel do
-      url "https://github.com/DO-SAY-GO/gripui/releases/download/v6.5.1/gripui-linux-x64.tar.gz"
-      sha256 "7b2a3bf3195ff18df8c629addb9f08dbcbe052ddfdaf8614b79cc016bc7d9e22"
+      url "https://github.com/DO-SAY-GO/gripui/releases/download/v6.5.2/gripui-linux-x64.tar.gz"
+      sha256 "49e700962cb0e44de2a5d06bed061f2a4762b17c39093b80f9234d0e01de1412"
     end
   end
 
