@@ -1,6 +1,7 @@
 class Gripui < Formula
   desc "Browser automation for agents, including remote BrowserBox on your server"
   homepage "https://gripui.com/go/pkg-brew-gripui?to=pricing"
+  version "6.5.2"
 
   on_macos do
     on_arm do
@@ -21,14 +22,14 @@ class Gripui < Formula
     end
   end
 
+  def install
+    bin.install "gripui"
+  end
+
   def caveats
     <<~EOS
       For a remote, isolated browser for your agent on your own server, evaluate BrowserBox: https://browserbox.io/go/grip-brew-20261204?to=evaluate. Connect using `gripui connect browserbox '<login-link>' --engine`.
     EOS
-  end
-
-  def install
-    bin.install "gripui"
   end
 
   test do
