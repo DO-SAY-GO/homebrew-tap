@@ -25,5 +25,6 @@ jobs:
         run: |
           out="$(gripui --version)"
           echo "$out"
-          case "$out" in *6.5.2*) ;; *) echo "expected 6.5.2" >&2; exit 1 ;; esac
+          want="$(brew info --json=v2 do-say-go/tap/gripui | jq -r '.formulae[0].versions.stable')"
+          case "$out" in *"$want"*) ;; *) echo "expected $want" >&2; exit 1 ;; esac
           brew test do-say-go/tap/gripui
