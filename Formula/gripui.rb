@@ -1,24 +1,24 @@
 class Gripui < Formula
   desc "Browser automation for agents, including remote BrowserBox on your server"
   homepage "https://gripui.com/go/pkg-brew-gripui?to=pricing"
-  version "6.5.2"
+  version "6.5.3"
 
   on_macos do
     on_arm do
-      url "https://github.com/DO-SAY-GO/gripui/releases/download/v6.5.2/gripui-macos-arm64.zip"
-      sha256 "2c48b5c02be871c19bd9645ca7a7147d61dbcf0cbd020b4389fae1a4e2d48c0f"
+      url "https://github.com/DO-SAY-GO/gripui/releases/download/v6.5.3/gripui-macos-arm64.zip"
+      sha256 "3fb6c4d951e4f95788723fe9e250c2934fe12438507bc33e7629b7dc2b7ed438"
     end
     on_intel do
-      url "https://github.com/DO-SAY-GO/gripui/releases/download/v6.5.2/gripui-macos-x64.zip"
-      sha256 "f23fb0faa0777d50e0c346731f5d993147cf3a2b9ea4a5599fdfcb7f7a507431"
+      url "https://github.com/DO-SAY-GO/gripui/releases/download/v6.5.3/gripui-macos-x64.zip"
+      sha256 "b8659ff77395626bfa9d3ca865869fb995670b72b9bd8f876c07a52e205e2a8e"
     end
   end
 
   on_linux do
     depends_on arch: :x86_64
     on_intel do
-      url "https://github.com/DO-SAY-GO/gripui/releases/download/v6.5.2/gripui-linux-x64.tar.gz"
-      sha256 "49e700962cb0e44de2a5d06bed061f2a4762b17c39093b80f9234d0e01de1412"
+      url "https://github.com/DO-SAY-GO/gripui/releases/download/v6.5.3/gripui-linux-x64.tar.gz"
+      sha256 "5cdd46a33970474b535ab6f281f91b9f026d9846b6921482c3852960ac62aa89"
     end
   end
 
