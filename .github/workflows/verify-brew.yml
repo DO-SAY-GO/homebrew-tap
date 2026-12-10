@@ -1,6 +1,12 @@
 name: verify-brew
 on:
   workflow_dispatch:
+    inputs:
+      formula:
+        description: Formula to install and test (its binary has the same name)
+        type: choice
+        options: [gripui, browserbox]
+        default: gripui
 permissions:
   contents: read
 jobs:
@@ -11,6 +17,8 @@ jobs:
         os: [macos-15, ubuntu-latest]
     runs-on: ${{ matrix.os }}
     timeout-minutes: 20
+    env:
+      FORMULA: ${{ inputs.formula || 'gripui' }}
     steps:
       - name: Set up Homebrew (Linux)
         if: runner.os == 'Linux'
@@ -20,11 +28,11 @@ jobs:
           HOMEBREW_NO_AUTO_UPDATE: "1"
         run: |
           brew tap do-say-go/tap
-          brew install do-say-go/tap/gripui
+          brew install "do-say-go/tap/$FORMULA"
       - name: Assert version
         run: |
-          out="$(gripui --version)"
+          out="$("$FORMULA" --version)"
           echo "$out"
-          want="$(brew info --json=v2 do-say-go/tap/gripui | jq -r '.formulae[0].versions.stable')"
+          want="$(brew info --json=v2 "do-say-go/tap/$FORMULA" | jq -r '.formulae[0].versions.stable')"
           case "$out" in *"$want"*) ;; *) echo "expected $want" >&2; exit 1 ;; esac
-          brew test do-say-go/tap/gripui
+          brew test "do-say-go/tap/$FORMULA"
