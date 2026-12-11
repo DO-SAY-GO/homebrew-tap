@@ -1,6 +1,6 @@
 class Browserbox < Formula
   desc "Remote browser isolation engine (commercial, bring your own license)"
-  homepage "https://browserbox.io/go/cat-brew?to=evaluate"
+  homepage "https://browserbox.io/go/cat-brew?to=truenas"
   version "21.1.2"
   license :cannot_represent
 
@@ -30,7 +30,7 @@ class Browserbox < Formula
   def caveats
     <<~EOS
       BrowserBox is commercial software and needs your own license key.
-      Get a license or a 7-day evaluation: https://browserbox.io/go/cat-brew?to=evaluate
+      Get a license or a 7-day evaluation: https://browserbox.io/go/cat-brew?to=truenas
       Terms: https://dosaygo.com/terms.txt
       License: https://github.com/BrowserBox/BrowserBox/blob/main/LICENSE.md
       Run `browserbox --full-install` once to install OS dependencies, then `browserbox --help`.
