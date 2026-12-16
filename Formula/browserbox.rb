@@ -24,7 +24,14 @@ class Browserbox < Formula
 
   def install
     binary = Dir["browserbox-*"].first
-    bin.install binary => "browserbox"
+    libexec.install binary => "browserbox"
+    # The installer refuses a symlink, so bin/browserbox is a small script that
+    # runs the real file by its real path.
+    (bin/"browserbox").write <<~SH
+      #!/bin/sh
+      exec "#{libexec}/browserbox" "$@"
+    SH
+    chmod 0555, bin/"browserbox"
   end
 
   def caveats
