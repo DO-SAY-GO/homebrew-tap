@@ -33,8 +33,8 @@ echo "deb [arch=amd64 signed-by=/usr/share/keyrings/google-chrome.gpg] https://d
 sudo apt-get update && sudo apt-get install -y google-chrome-stable
 cd /tmp
 for p in chromium chromium-sandbox; do
-  printf "Section: misc\nPriority: optional\nStandards-Version: 3.9.2\nPackage: $p\nVersion: 1:1.0\nDepends: google-chrome-stable\nDescription: stand-in for google-chrome-stable\n" > $p.ctl
-  equivs-build $p.ctl && sudo dpkg -i ${p}_1:1.0_all.deb
+  printf "Section: misc\nPriority: optional\nStandards-Version: 3.9.2\nPackage: $p\nVersion: 1.0\nDepends: google-chrome-stable\nDescription: stand-in for google-chrome-stable\n" > $p.ctl
+  equivs-build $p.ctl && sudo dpkg -i ${p}_*_all.deb
 done
 ```
 
