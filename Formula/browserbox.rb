@@ -41,7 +41,21 @@ class Browserbox < Formula
       Get a license or a 7-day evaluation: https://browserbox.io/go/cat-brew?to=truenas
       Terms: https://dosaygo.com/terms.txt
       License: https://github.com/BrowserBox/BrowserBox/blob/main/LICENSE.md
-      Run `browserbox --full-install` once to install OS dependencies, then `browserbox --help`.
+
+      Next, run these once, as your normal user (not root):
+        browserbox --full-install <hostname> <email>
+        bbx certify <your-license-key>
+        bbx start
+
+      <hostname> is the name or IP address you will browse to (localhost for this machine).
+      <email> is the address for the certificate terms. --full-install asks
+      "Do you agree and confirm licensed use? (yes/no)": answer yes only if you hold a license.
+      bbx start prints a login link; open it in your own browser.
+
+      On Ubuntu 24.04 there is no chromium package, so --full-install stops on
+      "chromium-sandbox has no installation candidate". Install Google Chrome and the
+      two small stand-in packages first. The steps are in the tap README:
+        https://github.com/DO-SAY-GO/homebrew-tap#browserbox
     EOS
   end
 
