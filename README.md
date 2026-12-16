@@ -28,7 +28,7 @@ The formula installs the release binary for macOS (Apple silicon) or Linux (x86-
 ```sh
 sudo apt-get update
 sudo apt-get install -y build-essential curl git procps file equivs jq wget gnupg
-wget -q -O - https://dl.google.com/linux/linux_signing_key.pub | sudo gpg --dearmor -o /usr/share/keyrings/google-chrome.gpg
+wget -q -O - https://dl.google.com/linux/linux_signing_key.pub | sudo gpg --batch --yes --dearmor -o /usr/share/keyrings/google-chrome.gpg
 echo "deb [arch=amd64 signed-by=/usr/share/keyrings/google-chrome.gpg] https://dl.google.com/linux/chrome/deb/ stable main" | sudo tee /etc/apt/sources.list.d/google-chrome.list
 sudo apt-get update && sudo apt-get install -y google-chrome-stable
 cd /tmp
