@@ -5,19 +5,19 @@ class Browserbox < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/BrowserBox/BrowserBox/releases/download/v21.1.5/browserbox-macos-arm64"
-      sha256 "fcbbd24789ace793dbde93ebeebfe195684c105febcb5c69b5fe5e2190ae849c"
+      url "https://github.com/BrowserBox/BrowserBox/releases/download/v21.1.6/browserbox-macos-arm64"
+      sha256 "02795fe8d0b3c0c15fead2e84f622c05e03534a56cf71e46ecc2d8b1f68a0a3f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BrowserBox/BrowserBox/releases/download/v21.1.5/browserbox-linux-arm64"
-      sha256 "2f86f60751a1d595e6eaf1a8e2f4192f3f1b78e4a2d15b5801ab85b73d139012"
+      url "https://github.com/BrowserBox/BrowserBox/releases/download/v21.1.6/browserbox-linux-arm64"
+      sha256 "34f74059f2257959be2f90d23ad85c6281e346c281fd73b0216f4e88d64d0583"
     end
     on_intel do
-      url "https://github.com/BrowserBox/BrowserBox/releases/download/v21.1.5/browserbox-linux-x64"
-      sha256 "8869464a9013608c50f51073eb1394a1ab790762402505947f996fdcc5246d00"
+      url "https://github.com/BrowserBox/BrowserBox/releases/download/v21.1.6/browserbox-linux-x64"
+      sha256 "5e0b8dfb6bb1ecde8b212156914e9bfe8dc7376ae6fa07ce8ec4096b048edc08"
     end
   end
 
