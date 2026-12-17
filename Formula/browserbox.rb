@@ -5,19 +5,19 @@ class Browserbox < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/BrowserBox/BrowserBox/releases/download/v21.1.4/browserbox-macos-arm64"
-      sha256 "a3f1628a70ebccb6c8d0cf04bd50e6afe614fb1e91eef1c6bc532dbe65f01207"
+      url "https://github.com/BrowserBox/BrowserBox/releases/download/v21.1.5/browserbox-macos-arm64"
+      sha256 "fcbbd24789ace793dbde93ebeebfe195684c105febcb5c69b5fe5e2190ae849c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BrowserBox/BrowserBox/releases/download/v21.1.4/browserbox-linux-arm64"
-      sha256 "7c0e2e4d7561b23c45f978ea27875acd164b4deaa64067b2229d3aca2f7caaf1"
+      url "https://github.com/BrowserBox/BrowserBox/releases/download/v21.1.5/browserbox-linux-arm64"
+      sha256 "2f86f60751a1d595e6eaf1a8e2f4192f3f1b78e4a2d15b5801ab85b73d139012"
     end
     on_intel do
-      url "https://github.com/BrowserBox/BrowserBox/releases/download/v21.1.4/browserbox-linux-x64"
-      sha256 "fe8794ae88d776e8bc6baff6165200c2088a5f39cf223625ebeace3a39580b0f"
+      url "https://github.com/BrowserBox/BrowserBox/releases/download/v21.1.5/browserbox-linux-x64"
+      sha256 "8869464a9013608c50f51073eb1394a1ab790762402505947f996fdcc5246d00"
     end
   end
 
@@ -50,11 +50,6 @@ class Browserbox < Formula
       <email> is the address for the certificate terms. --full-install asks
       "Do you agree and confirm licensed use? (yes/no)": answer yes only if you hold a license.
       bbx start prints a login link; open it in your own browser.
-
-      On Ubuntu 24.04 there is no chromium package, so --full-install stops on
-      "chromium-sandbox has no installation candidate". Install Google Chrome and the
-      two small stand-in packages first. The steps are in the tap README:
-        https://github.com/DO-SAY-GO/homebrew-tap#browserbox
     EOS
   end
 
