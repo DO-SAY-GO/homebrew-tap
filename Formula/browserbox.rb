@@ -1,24 +1,23 @@
 class Browserbox < Formula
   desc "Remote browser isolation engine (commercial, bring your own license)"
   homepage "https://browserbox.io/go/cat-brew?to=truenas"
-  version "21.1.2"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/BrowserBox/BrowserBox/releases/download/v21.1.2/browserbox-macos-arm64"
-      sha256 "f27f8cc76997f1705842c47b46faba5970f7955135cca905c712e563f4765deb"
+      url "https://github.com/BrowserBox/BrowserBox/releases/download/v21.1.4/browserbox-macos-arm64"
+      sha256 "a3f1628a70ebccb6c8d0cf04bd50e6afe614fb1e91eef1c6bc532dbe65f01207"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BrowserBox/BrowserBox/releases/download/v21.1.2/browserbox-linux-arm64"
-      sha256 "b4b4b2c17a67e3d124c5306dc04b7f5fa5411525ca095fa17fb5f578f19fa579"
+      url "https://github.com/BrowserBox/BrowserBox/releases/download/v21.1.4/browserbox-linux-arm64"
+      sha256 "7c0e2e4d7561b23c45f978ea27875acd164b4deaa64067b2229d3aca2f7caaf1"
     end
     on_intel do
-      url "https://github.com/BrowserBox/BrowserBox/releases/download/v21.1.2/browserbox-linux-x64"
-      sha256 "564e80ae7f8b3d50a5021a5ab88404eca47fd0deb44eec2fad7e3ea719e6dbba"
+      url "https://github.com/BrowserBox/BrowserBox/releases/download/v21.1.4/browserbox-linux-x64"
+      sha256 "fe8794ae88d776e8bc6baff6165200c2088a5f39cf223625ebeace3a39580b0f"
     end
   end
 
