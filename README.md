@@ -15,7 +15,7 @@ See the [Grip repository](https://github.com/DO-SAY-GO/gripui) for usage.
 
 Using Grip with an agent: [gripui MCP: a real browser for Claude Code and Codex](https://gripui.com/learn/mcp-real-browser), and [human handoff for agent login, 2FA, and CAPTCHA](https://gripui.com/handoff).
 
-For a remote, isolated browser for your agent on your own server, evaluate BrowserBox: [https://browserbox.io/go/grip-tap-readme-20261204?to=truenas](https://browserbox.io/go/grip-tap-readme-20261204?to=truenas). Connect using `gripui connect browserbox '<login-link>' --engine`.
+For a remote, isolated browser for your agent on your own server, evaluate BrowserBox: [https://browserbox.io/go/grip-tap-readme-20261204?to=evaluate](https://browserbox.io/go/grip-tap-readme-20261204?to=evaluate). Connect using `gripui connect browserbox '<login-link>' --engine`.
 
 ## BrowserBox
 
