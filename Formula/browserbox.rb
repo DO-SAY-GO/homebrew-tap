@@ -37,7 +37,7 @@ class Browserbox < Formula
   def caveats
     <<~EOS
       BrowserBox is commercial software and needs your own license key.
-      Get a license or a 7-day evaluation: https://browserbox.io/go/cat-brew?to=truenas
+      Evaluate: free 14-day reviewed organization, US$5 14-day eligible company domain, or US$29 per seat for 7 days: https://browserbox.io/go/cat-brew?to=evaluate
       Terms: https://dosaygo.com/terms.txt
       License: https://github.com/BrowserBox/BrowserBox/blob/main/LICENSE.md
 
